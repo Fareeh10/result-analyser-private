@@ -1,0 +1,98 @@
+<br>
+<section id="main-section">
+    <h2 class="title">MES Result Report Generation & Analytics Tool</h2>
+    <div class="accent-line"></div>
+    <br><br>
+    <div id="form">
+        <label><i class="fa-regular fa-file-lines"></i>&nbspUpload Results File (PDF)<small class="helper-text">Official KTU consolidated result PDF</small></label>
+        <div class="upload-dropzone" id="dropzone">
+
+            <!-- EMPTY STATE -->
+            <div class="upload-empty">
+                <div class="upload-icon">
+                <i class="fa-regular fa-file-lines"></i>
+                </div>
+                <p class="dropPdf-text">Drop your PDF File here</p>
+                <p class="browse-text">or click to browse</p>
+            </div>
+
+            <!-- FILLED STATE -->
+            <div class="upload-filled">
+                <div class="success-icon">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <div class="file-info">
+                    <p class="dropPdf-text file-text"></p>
+                    <p class="browse-text file-kb"></p>
+                </div>
+                <button class="remove-btn">&times;</button>
+            </div>
+
+            <input type="file" id="inputFile" accept="application/pdf" hidden />
+        </div>
+        
+        <br>
+        <div class="selectors-container">
+            <div class="selector-container">
+                <label><i class="fa-regular fa-calendar"></i> Year of admission</label> {{!-- <small class="helper-text">Batch identifier for reports & analytics</small> --}}
+                <div class="select-wrapper">
+                    <select id="year-select">
+                        <option value="" disabled selected hidden>Select Year</option>
+                        {{#each allYears}}
+                            <option value="{{this.year}}">{{this.year}}</option>
+                        {{/each}}
+                    </select>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>   
+            </div>
+
+            <div class="selector-container">
+                <label><img src="/images/chalk.png" class="img2" width="19px"> Batch</label> 
+                <div class="select-wrapper">
+                    <select id="batch-select" disabled>
+                        <option value="" disabled selected hidden>Select Batch</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>   
+            </div>
+        </div>
+        
+        <br>
+        <button style="margin-top:10px" class="primary-btn" id="generate-btn">Generate Result Reports &nbsp<i class="fa-solid fa-download"style="color:white"></i></button><!--<i class="fa-regular fa-file-lines"></i>-->
+        <button id="analyticsBtn" class="primary-btn" style="display: none">View Analytics &nbsp<i class="fa-solid fa-chart-line"style="color:white"></i></button>
+    </div>
+    <br>
+</section>
+
+<section id="dashboard"></section>
+
+<!-- 
+
+fetch('/result', {
+    method: "POST",
+    body: formData
+})
+
+Sends a POST request to your backend route -> /result.
+The body is the formData that contains the PDF.
+No need to set Content-Type — fetch automatically sets the correct multipart/form-data boundary for FormData.
+
+.then(response => {
+    return response.text();
+})
+
+The server returns the extracted text.
+.text() converts the raw response into a string.
+
+(If your server returned JSON, you'd use response.json() instead.)
+
+.then(extractedText => {
+    resultArea.value = extractedText;
+})
+
+Takes the extracted text sent by the server.
+Writes it into a text area (or any input-like element) called resultArea.
+In effect:
+📄 User selects PDF → clicks button → PDF sent to server → server extracts text → displayed in resultArea.
+
+  -->

@@ -1,0 +1,25 @@
+<section id="facultylogin">
+    <p style="color:black">Login to access your department data</p><br>
+    {{#if error}}
+        <p class="error-message" style="color:red; font-weight:bold;">{{error}}</p><Br>
+    {{/if}}
+    <form action="/faculty/login" class="login-div" method="POST">
+        <h2>Faculty Login</h2>
+      
+        <br>
+        <label><i class="fa-solid fa-users"></i> &nbspDepartment</label>
+        <div class="select-wrapper">
+            <select name="dept" required> {{!-- only inputs with a name attribute are submitted. --}}
+                <option value="" disabled selected>Select department</option>
+                <option value="CSE">CSE</option>
+            </select>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+
+        <br>
+        <label><i class="fa-solid fa-key"></i> Password</label>
+        <input id="passwordField" name="password" type="password" placeholder="Enter faculty password"> 
+        <br><br>
+        <button class="primary-btn" type="submit" id="loginBtn"><i class="fa-solid fa-arrow-right-to-bracket" style="color:white"></i> Sign in</button>
+    </form>
+</section>

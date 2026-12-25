@@ -1,0 +1,203 @@
+[
+  {
+    _id: ObjectId('698219a395516d913c48db80'),
+    adm_year: 2025,
+    semester: 'S1',
+    dept: 'CSE',
+    batch: 'A',
+    teachers: {
+      GAMAT201: 'Dr. Mansoor P.',
+      GAPHT121: 'Dr. Suneesh P U',
+      GXCYT122: '—',
+      GXEST203: 'Ms. Mahmootha Nazreen V. P.',
+      GXEST204: 'Ms. Mahmootha Nazreen V. P.',
+      PCCST205: 'Ms. Shyni K.',
+      GXESL208: 'Ms. Padmam Kaimal, Dr. Suneesh P U',
+      UCEST206: 'Mr. Joshy George',
+      UCHUT128: 'Mr. Joshy George',
+      UCHWT127: 'Mr. Joshy George'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db81'),
+    adm_year: 2025,
+    semester: 'S1',
+    dept: 'CSE',
+    batch: 'B',
+    teachers: {
+      GAMAT201: 'Mr. Mohammed Sherin V',
+      GAPHT121: 'Dr. Suneesh P U',
+      GXCYT122: '—',
+      GXEST203: 'Ms. Mahmootha Nazreen V. P.',
+      GXEST204: 'Ms. Mahmootha Nazreen V. P.',
+      PCCST205: 'Ms. Shyni K.',
+      GXESL208: 'Dr. Shyma Mohammed, Dr. Suneesh P U',
+      UCEST206: 'Mr. Joshy George',
+      UCHUT128: 'Mr. Joshy George',
+      UCHWT127: 'Mr. Joshy George'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db82'),
+    adm_year: 2025,
+    semester: 'S1',
+    dept: 'CSE',
+    batch: 'C',
+    teachers: {
+      GAMAT201: 'Ms. Lulu Farshana P.',
+      GAPHT121: 'Mr. Vijoy K P',
+      GXCYT122: '—',
+      GXEST203: 'Ms. Shyni K.',
+      GXEST204: 'Ms. Shyni K.',
+      PCCST205: 'Ms. Shyni K.',
+      GXESL208: 'Ms. Roshin R., Mr. Vijoy K P',
+      UCEST206: 'Mr. Joshy George',
+      UCHUT128: 'Mr. Joshy George',
+      UCHWT127: 'Mr. Joshy George'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db83'),
+    adm_year: 2024,
+    semester: 'S3',
+    dept: 'CSE',
+    batch: 'A',
+    teachers: {
+      PCCST303: 'Dr. Asha G.',
+      GAEST305: 'Ms. Fahma P.',
+      PBCST304: 'Ms. Nusrath P.K.',
+      PCCST302: 'Ms. Shyni K.',
+      PCCSL307: 'Dr. Asha G., Ms. Indu P.'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db84'),
+    adm_year: 2024,
+    semester: 'S3',
+    dept: 'CSE',
+    batch: 'B',
+    teachers: {
+      PCCST303: 'Ms. Jasila E.K.',
+      GAEST305: 'Ms. Haseena M.K.',
+      PBCST304: 'Ms. Aswathy Babu C.A.',
+      PCCST302: 'Ms. Shamseera Sherin',
+      PCCSL307: 'Ms. Jasila E.K., Ms. Farseena P.'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db85'),
+    adm_year: 2024,
+    semester: 'S3',
+    dept: 'CSE',
+    batch: 'C',
+    teachers: {
+      PCCST303: 'Ms. Priyanka P.',
+      GAEST305: 'Ms. Haseena M.K.',
+      PBCST304: 'Mr. Badharudheen P.',
+      PCCST302: 'Ms. Shamseera Sherin',
+      PCCSL307: 'Mr. Aneesh M. Haneef, Ms. Priyanka P.'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db86'),
+    adm_year: 2023,
+    semester: 'S5',
+    dept: 'CSE',
+    batch: 'A',
+    teachers: {
+      CST301: 'Ms. Farzana T.',
+      CST303: 'Mr. Jiju T.D.',
+      CST305: 'Mr. Harikrishnan G.R.',
+      CST307: 'Mr. Sreekanth E.S.',
+      CST309: 'Ms. Indu P.',
+      MCN301: 'Ms. Farseena P.',
+      CSL331: 'Ms. Farzana T., Ms. Fahma P.',
+      CSL333: 'Mr. Jiju T.D., Mr. Badharudheen P., Mr. Syed Farook K.'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db87'),
+    adm_year: 2023,
+    semester: 'S5',
+    dept: 'CSE',
+    batch: 'B',
+    teachers: {
+      CST301: 'Ms. Ashna K.',
+      CST303: 'Ms. Swathy Sekhar',
+      CST305: 'Ms. Farseena P.',
+      CST307: 'Ms. Gaya Nair P.',
+      CST309: 'Mr. Syed Farook K.',
+      MCN301: 'Ms. Annes Philip',
+      CSL331: 'Ms. Gaya Nair P., Ms. Fathima Sharin P.V.',
+      CSL333: 'Ms. Swathy Sekhar, Ms. Shyni K.'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db88'),
+    adm_year: 2023,
+    semester: 'S5',
+    dept: 'CSE',
+    batch: 'C',
+    teachers: {
+      CST301: 'Ms. Farzana T.',
+      CST303: 'Mr. Jiju T.D.',
+      CST305: 'Mr. Harikrishnan G.R.',
+      CST307: 'Mr. Sreekanth E.S.',
+      CST309: 'Ms. Indu P.',
+      MCN301: 'Ms. Fahma P.',
+      CSL331: 'Ms. Aswathy Babu C.A., Ms. Ashna K.',
+      CSL333: 'Mr. Badharudheen P., Ms. Haseena M.K.'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db89'),
+    adm_year: 2022,
+    semester: 'S7',
+    dept: 'CSE',
+    batch: 'A',
+    teachers: {
+      CST401: 'Ms. Gaya Nair P.',
+      MCN401: 'Mr. Aneesh M. Haneef',
+      CST463: 'Ms. Nusrath P.K.',
+      CST413: 'Ms. Swathy Sekhar',
+      CST423: 'Ms. Aswathy Babu C.A.',
+      CSL411: 'Mr. Sreekanth E.S., Ms. Shamseera Sherin',
+      CSQ413: 'Dr. Asha G., Ms. Indu P.',
+      CSD415: 'Mr. Syed Farook K.'
+    }
+  },
+  {
+    _id: ObjectId('698219a395516d913c48db8a'),
+    adm_year: 2022,
+    semester: 'S7',
+    dept: 'CSE',
+    batch: 'B',
+    teachers: {
+      CST401: 'Ms. Annes Philip',
+      MCN401: 'Mr. Syed Farook K.',
+      CST463: 'Mr. Badharudheen P.',
+      CST413: 'Ms. Swathy Sekhar',
+      CST423: 'Ms. Aswathy Babu C.A.',
+      CSL411: 'Mr. Harikrishnan G.R., Ms. Nusrath P.K.',
+      CSQ413: 'Ms. Gaya Nair P., Ms. Mahmootha Nazreen V.P.',
+      CSD415: 'Ms. Annes Philip'
+    }
+  },
+  {
+    _id: ObjectId('698867531feca411f912bedd'),
+    adm_year: 2023,
+    semester: 'S4',
+    dept: 'CSE',
+    batch: 'A',
+    teachers: {
+      MAT206: 'Dr. Sajidha P',
+      CST202: 'Mr. Jiju T D',
+      CST204: 'Ms. Gaya Nair P',
+      CST206: 'Ms. Annes Philip',
+      EST200: 'Mr. Syed Farook K',
+      MCN202: 'Ms. Shan Jasmin P',
+      CSL202: 'Ms. Farisha T, Ms. Neenu T S',
+      CSL204: 'Ms. Indu P, Ms. Haseena M K'
+    }
+  }
+]

@@ -1,0 +1,39 @@
+#adminlogin{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  flex-direction: column;
+}
+
+#adminlogin h2{
+  text-align: center;
+  margin: 0px;
+  margin-bottom: 5px;
+  margin-top:10px;
+  font-family: montserrat;
+}
+
+#adminlogin p{
+  margin:0px;
+  text-align: center;
+  color:gray;
+  margin-bottom:5px;
+}
+
+.login-div label{
+  margin-bottom: 8px;
+  margin-top: 10px;
+  font-size:17px;
+}
+
+#adminPasswordField, #usernameField{
+  padding: 15px 13px;
+  border: 1px solid rgba(128, 128, 128, 0.289);
+  border-radius: 12px;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 15px;
+  appearance: none;
+}

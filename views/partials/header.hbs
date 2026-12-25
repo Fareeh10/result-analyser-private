@@ -1,0 +1,36 @@
+<header>
+    <div class="logo-div">
+        <img src="/images/image.png" width="40">
+        <span class="header-tag">Academic Analysis Tool</span>
+    </div>
+
+    <nav id="navbar">
+        <div class="close-btn-div">
+            <button id="close-btn2">&times</button>
+        </div>
+        
+        {{#if shownavlinks}}
+            <a id="home" class="nav-link {{#if home}}active{{/if}}" href="/">Home</a>
+            {{!-- <a id="howitworks" class="nav-link {{#if how}}active{{/if}}" href="/howitworks">How it works?</a> --}}
+            <a id="about" class="nav-link {{#if about}}active{{/if}}" href="/about">About</a>
+            <a class="btn faculty-login-btn" href="/facultylogin">Faculty Login</a>
+        {{else if facultyPage}}
+            <a class="btn faculty-login-btn" href="/">Log out</a>
+            
+        {{else}}
+            
+        {{/if}}
+    </nav>
+
+    {{#if shownavlinks}}
+        <button id="hamburger-btn"><i class="fa-solid fa-bars"></i></button>
+    {{else if facultyPage}}
+        <button id="hamburger-btn"><i class="fa-solid fa-bars"></i></button>
+    {{else}}
+            
+    {{/if}}
+</header>
+
+<div class="header-overlay">
+        
+</div>

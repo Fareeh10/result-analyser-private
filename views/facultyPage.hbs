@@ -1,0 +1,216 @@
+<section id="facultyPage">
+    
+    <div class="page-container">
+        <h2 class="faculty-title" data-dept="{{dept}}">{{dept}} Department faculty Panel</h2>
+
+        <div class="dept-div">
+            <div class="top-div">
+                <h3>Department Strength</h3>
+                <button id="add-year-btn" class="faculty-green-btn"><i class="fa-solid fa-plus"></i> Add New Admission Year</button>
+                    
+            </div>
+            
+            <div class="strength-cards-div">
+                {{#each lastFourYears}}
+                    <div class="strength-card">
+                        <div class="year-div">
+                            <p><i class="fa-regular fa-calendar"></i>&nbsp{{this.year}}</p> 
+                            {{!-- &nbsp<i class="fa-solid fa-circle-minus" style="color:red; height:100%;"></i> --}}
+                        </div>
+
+                        <div class="details-div">
+                            <p><b>{{this.batches}}</b> Batches</p>
+                        </div>
+                    </div>
+                {{else}}
+                    <p class="empty-text">No department strength data available</p>
+                {{/each}}
+            </div>
+
+        </div>
+        
+        <div class="batch-div">
+            <h3>Batch Data</h3>
+
+            <div class="batch-select-div">
+
+                <div class="select-wrapper faculty-select-wrapper">
+                    <select style="padding:12px 13px;" name="admYear" id="year_selecter">
+                        <option value="" disabled selected>Select Year of Admission</option>
+                        {{#each allYearDetails}}
+                            <option value="{{this.year}}">{{this.year}}</option>
+                        {{/each}}
+                    </select>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+                <div class="select-wrapper faculty-select-wrapper">
+                    <select style="padding:12px 13px;" name="admYear" id="batch_selecter" disabled>
+                        <option value="" disabled selected>Select Batch</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+                <button id="load-batch-btn" style="background: #BDBDBD" class="faculty-green-btn">Load Batch Data</button>
+            </div>
+
+            <div id="batch-data-div" class="data-div">
+                <div class="icon-div">
+                    <i class="fa-solid fa-folder-open"></i>
+                </div>
+                <p style="font-weight:bold; color:gray;text-align: center;padding-inline:10px">Select both year of admission and batch to load batch data</p>
+            </div>
+        </div>
+
+
+        
+        
+        {{!-- <div class="subjects-section dept-div">
+
+            <h2 style="text-align:left;">Subjects</h2>
+            <div class="actions">
+                
+                <div id="semester-select-wrapper" class="select-wrapper faculty-select-wrapper teacher-select-wrapper" style="width: 100%;">
+                    <select name="subject-selector" id="subject-selector">
+                        <option value="1" selected>S1</option>
+                        <option value="2">S2</option>
+                        <option value="3">S3</option>
+                        <option value="4">S4</option>
+                        <option value="5">S5</option>
+                        <option value="6">S6</option>
+                        <option value="7">S7</option>
+                        <option value="8">S8</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                
+                <button id="add-subject-btn" class="faculty-green-btn">+ Add Subjects</button>
+            </div>
+
+            <div id="subjects-container"></div>
+
+        </div> --}}
+
+        
+    </div>
+
+    <div id="year-overlay" class="modal_background_overlay">
+        <div class="modal">
+            <div id="modal-top-div"><button id="close-btn"><i class="fa-solid fa-xmark"></i></button></div>
+            <div class="modal-body">
+                <p id="modal-title">Add next Admission Year</p>
+                <hr>
+                <label class="modal-label" for="modal_years_field">Admission Year</label>
+                <input class="modal-input" type="number" id="modal_years_field" value="{{nextYear}}" min="{{nextYear}}" max="9999" required><br>
+                <label class="modal-label" for="modal_batches_field">Number of Batches</label>
+                <input class="modal-input" type="number" id="modal_batches_field" value="1" min="1" required><br>
+                
+                <button style="margin-top:10px;" id="submit-new-year-btn" class="faculty-green-btn">Add Year</button>  
+                <button style="display:none;margin-top:10px;" id="confirm-Year-btn" class="faculty-green-btn">Confirm</button>  
+                <button style="display:none;margin-top:15px" id="cancel-Year-btn" class="red-btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="semester-modal" class="semester-modal hidden">
+    <div class="modal-card">
+        <div class="modal-header">
+            <h3>Add/Edit Result</h3>
+            <span id="close-sem-modal">&times;</span>
+        </div>
+
+        <div class="modal-body">
+            <label>Semester</label>
+            <select class="modal-input" id="semester-select"></select>
+
+            <label>Pass Percentage</label>
+            <input class="modal-input" type="number" id="semester-percentage" min="0" max="100" step="0.10">
+        </div>
+
+        <div class="modal-footer">
+            <button id="save-semester" style="width: 100%; margin-top:10px" class="faculty-green-btn">Save</button>
+        </div>
+    </div>
+    </div>
+
+    <div id="students-overlay" class="modal_background_overlay">
+        <div id="students-modal" class="modal hidden">
+        
+
+                <div class="modal-header">
+                <h3>Students List</h3>
+                <span id="close-students-modal">&times;</span>
+                </div>
+
+                <div class="modal-body">
+
+                <input type="text" id="student-search" placeholder="Search register or name..." class="search-box">
+
+                <div class="table-wrapper">
+                    <table class="students-table">
+                    <thead>
+                        <tr>
+                        <th>Register No</th>
+                        <th>Name</th>
+                        </tr>
+                    </thead>
+                    <tbody id="students-table-body"></tbody>
+                    </table>
+                </div>
+
+                <p id="student-count" class="text-helper"></p>
+
+                </div>
+        </div>
+    </div>
+
+    <div id="teachers-overlay" class="modal_background_overlay">
+        
+        <div id="add-teacher-modal" class="modal-card hidden">
+            <div class="modal-header">
+                <h3>Add Teacher</h3>
+                <span id="close-teacher-modal">&times;</span>
+            </div>
+
+            <div class="modal-body">
+                <label>Faculty Names</label>
+                <input class="modal-input" type="text" id="teachers-names" placeholder="eg : Mrs Sreya, Mr Iqbal" required>
+
+                <label>Subject Code</label>
+                <input class="modal-input" type="text" id="teacher-subject-code" placeholder="eg : CSL333" style="text-transform: uppercase;"  required>
+            
+                <button id="submit-teacher-btn" style="margin-top:25px;" class="faculty-green-btn">Add Teacher</button>
+                {{!-- <button id="close-teacher-btn" style="margin-top:15px;" class="red-btn">Close</button> --}}
+            </div>
+        </div>
+        
+    </div>
+
+    <div id="edit-teachers-overlay" class="modal_background_overlay">
+        
+        <div id="edit-teacher-modal" class="modal-card hidden">
+            <div class="modal-header">
+                <h3>Edit</h3>
+                <span id="close-edit-teacher-btn">&times;</span>
+            </div>
+
+            <div class="modal-body">
+                <label>Faculty Names</label>
+                <input class="modal-input" type="text" id="edit-teachers-names" placeholder="eg : Mrs Sreya, Mr Iqbal" required>
+
+                <label>Subject Code</label>
+                <input class="modal-input" type="text" id="edit-teacher-subject-code" placeholder="eg : CSL333" style="text-transform: uppercase;"  required>
+            
+                <button id="edit-teacher-btn" style="margin-top:25px;" class="faculty-green-btn">Edit Teacher</button>
+                {{!-- <button id="close-teacher-btn" style="margin-top:15px;" class="red-btn">Close</button> --}}
+            </div>
+        </div>
+        
+    </div>
+    <div id="toast" class="toast"></div>
+    
+    
+</section>
+
+<br><br>
+

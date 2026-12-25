@@ -1,0 +1,26 @@
+<div class="dept-div">
+            <div class="top-div">
+                <h3>Department Strength</h3>
+                <button id="add-year-btn" class="faculty-green-btn"><i class="fa-solid fa-plus"></i> Add New Admission Year</button>
+                    
+            </div>
+            
+            <div class="strength-cards-div">
+                {{#each lastFourYears}}
+                    <div class="strength-card">
+                        <div class="year-div">
+                            <p><i class="fa-regular fa-calendar"></i>&nbsp{{this.year}}</p> 
+                            {{!-- &nbsp<i class="fa-solid fa-circle-minus" style="color:red; height:100%;"></i> --}}
+                        </div>
+
+                        <div class="details-div">
+                            <p><b>{{this.batches}}</b> Batches</p>
+                        </div>
+                    </div>
+                {{else}}
+                    <p class="empty-text">No department strength data available</p>
+                {{/each}}
+            </div>
+
+</div>
+

@@ -1,0 +1,19 @@
+<section id="adminlogin">
+    <p style="color:black">Login to access admin Panel</p><br>
+    {{#if error}}
+        <p class="error-message" style="color:red; font-weight:bold;">{{error}}</p><Br>
+    {{/if}}
+    <form action="/admin/adminpage" class="login-div" method="POST">
+        <h2>Admin Login</h2>
+      
+        <br>
+        <label><i class="fa-solid fa-users"></i> &nbspUsername</label>
+        <input id="usernameField" name="username" type="text" placeholder="Enter admin username">
+
+        <br>
+        <label><i class="fa-solid fa-key"></i> Password</label>
+        <input id="adminPasswordField" name="password" type="password" placeholder="Enter admin password"> 
+        <br><br>
+        <button class="primary-btn" type="submit" id="loginBtn"><i class="fa-solid fa-arrow-right-to-bracket" style="color:white"></i> Sign in</button>
+    </form>
+</section>
